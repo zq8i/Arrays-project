@@ -1,0 +1,12 @@
+c:\users\zl0vi\documents\visual studio 2015\Projects\Arrays project\Arrays project\bin\Debug\Arrays project.exe.config
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\obj\Debug\Arrays project.vbprojResolveAssemblyReference.cache
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\obj\Debug\Arrays_project.Form1.resources
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\obj\Debug\Arrays_project.Resources.resources
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\obj\Debug\Arrays project.vbproj.GenerateResource.Cache
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\obj\Debug\Arrays project.xml
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\bin\Debug\Arrays project.exe
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\bin\Debug\Arrays project.pdb
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\bin\Debug\Arrays project.xml
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\obj\Debug\Arrays project.exe
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\obj\Debug\Arrays project.pdb
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\Arrays project\Arrays project\obj\Debug\Arrays_project.Form2.resources
